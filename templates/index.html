@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💳 Fraud Detection System</h1>
+    <p class="subtitle">Enter transaction details</p>
+
+    <form action="/predict" method="post">
+
+        <input type="number" step="any" name="amount" placeholder="Transaction Amount (₹)" required>
+
+        <input type="text" name="time" placeholder="Time (HH:MM)" required>
+
+        <input type="text" name="location" placeholder="Location (India / USA / UK)" required>
+
+        <button type="submit">🔍 Predict</button>
+
+    </form>
+
+    {% if prediction_text %}
+    <div class="result {{status}}">
+        <h2>{{ prediction_text }}</h2>
+        <p>Fraud Probability: {{ probability }}</p>
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
