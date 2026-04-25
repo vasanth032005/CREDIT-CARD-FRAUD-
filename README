@@ -1,0 +1,46 @@
+# 💳 Credit Card Fraud Detection System
+
+An end-to-end Machine Learning project that detects fraudulent credit card transactions using a trained model and a web-based interface.
+
+---
+
+## 🚀 Project Overview
+
+This project predicts whether a transaction is **Fraudulent** or **Normal** based on user inputs such as:
+
+- 💰 Amount  
+- ⏰ Time  
+- 🌍 Location  
+
+The system processes inputs through a Machine Learning pipeline and displays real-time predictions via a Flask web application.
+
+---
+
+## 🧠 How It Works
+
+User Input  
+↓  
+Feature Engineering  
+↓  
+Scaling (StandardScaler)  
+↓  
+PCA Transformation  
+↓  
+ML Model (Random Forest)  
+↓  
+Prediction Output  
+
+---
+
+## 🛠 Tech Stack
+
+- **Python**
+- **Pandas, NumPy**
+- **Scikit-learn**
+- **Imbalanced-learn (SMOTE)**
+- **Flask**
+- **HTML, CSS**
+
+---
+
+## 📁 Project Structure
